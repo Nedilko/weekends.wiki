@@ -1,6 +1,4 @@
-# Setting up local development environment
-
-## Working from remote repo
+# Working from remote repo
 
 The preferable way to setup project is to use development container. \
 This container builds and runs on you local machine in separate docker container. \
@@ -15,6 +13,6 @@ If you are using Visual Studio Code (pre-requirements [here](https://code.visual
 
 Default extensions will be installed.
 
-## Working from local repo copy
+# Working from local repo copy
 
 TODO
