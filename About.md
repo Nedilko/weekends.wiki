@@ -61,9 +61,8 @@ It consists of:
 
 ## Body
 Settings stored in browser local storage. \
-On first load, default values are applied[^defaults]. \
+On first load, default values are applied. \
 On next **Timer** count, settings applies to it.
-
 
 * **Greetings text** shows after **Timer** finishes. \
 Max length is 20 any symbols.
@@ -83,3 +82,8 @@ On enabled, main **Theme switcher** hides, because now is used system theme.
 Theme changes from dark to light and vice versa, by toggling it. \
 After page reload, theme remain unchanged. \
 It hidden when **Use system theme** enabled in settings modal.
+
+# Settings default values
+* Day - 5
+* Hour - 17
+* Use system theme - off
