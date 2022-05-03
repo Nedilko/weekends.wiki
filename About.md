@@ -30,17 +30,17 @@ and instead shows Greetings text.
 # Timer
 It consists of:
 * Timer header - text located above timer
-* Timer
+* Countdown
 
 ## Timer text
 This text never changes and hides along with timer.
 
-## Timer
+## Countdown
 It consists of 4 Digital blocks. \
 Each **Digit block** has title, digit, separator.
 
 ## Behaviour
-When appestats, timer starts countdown to predefined day and hour. \
+When application stats, timer starts countdown to predefined day and hour. \
 When countdown finishes (reaches zero), it hides along with its **Time text**. \
 Instead of it **Greeting text** appears.
 
