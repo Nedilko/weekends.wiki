@@ -2,8 +2,8 @@
 
 ![localhost_3000_](https://user-images.githubusercontent.com/15196815/166434783-e8db1f51-e415-4e57-905a-f7f3a4e360c6.png)
 
-This applications is showing you countdown until nearest weekends.
-### It consists of main sections:
+This applications is showing you countdown until nearest weekends. \
+It consists of main sections:
 * Header
 * App title
 * Timer
